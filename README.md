@@ -26,7 +26,16 @@ I work across data pipelines, analytics-ready models, reporting, and visualizati
 
 ## Certifications
 
-- dbt Fundamentals — dbt Labs
+- **dbt Fundamentals** — dbt Labs (Sep 2025)
+- **Microsoft Certified: Azure Data Engineer Associate** — Microsoft (Mar 2024; expired Mar 2026)
+- **Microsoft Azure Data Engineering Associate (DP-203) Specialization** — Microsoft (Oct 2023)
+- **Business Intelligence & Data Analyst (BIDA)™** — Corporate Finance Institute (Jan 2023)
+- **Financial Modeling & Valuation Analyst (FMVA)®** — Corporate Finance Institute (Jul 2022)
+- **Data Analyst in Power BI** — DataCamp (May 2022)
+- **Finance & Quantitative Modeling for Analysts** — University of Pennsylvania (Apr 2022)
+- **Google Data Analytics Professional** — Google (Oct 2021)
+- **Giving Helpful Feedback** — University of Colorado (May 2021)
+- **Inclusive Leadership: The Power of Workplace Diversity** — University of Colorado Boulder (May 2021)
 
 ## Connect
 
