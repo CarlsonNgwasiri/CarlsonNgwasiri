@@ -8,12 +8,13 @@ I work across data pipelines, analytics-ready models, reporting, and visualizati
 
 ## Skills and tools
 
-- **Data engineering and transformation:** SQL, Python, Azure, Databricks, dbt, Airflow
-- **Analytics and business intelligence:** Power BI, Looker, Metabase, Excel/VBA
+- **Data engineering and transformation:** SQL, Python, Databricks, dbt, Airflow, Azure
+- **Analytics and business intelligence:** Power BI, Tableau, Metabase, Excel/VBA
 - **Analytics:** product and customer analytics, revenue operations, commercial analytics, financial modeling, forecasting, and performance analytics
 - **Data foundations:** pipeline development, analytics-ready data modeling, data quality, automation, and process optimization
 - **Applied projects:** pandas, Jupyter Notebook, exploratory data analysis, feature engineering, and machine-learning workflows
-- **Web application development:** Django, HTML, CSS, and SQLite
+- **Web application development:** Django, HTML, CSS
+- **Databases:** PostgreSQL, MySQL
 
 ## Selected projects
 
