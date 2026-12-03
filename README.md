@@ -1,16 +1,19 @@
 # Hi, I'm Carlson Ngwasiri
 
-**Data Analytics | Business Intelligence | Revenue Analytics | Marketing analytic**
+**Data & Business Analytics Professional | Product Analytics | Revenue Operations | Financial Analytics | Business Intelligence**
 
-I build data projects and practical tools that turn raw information into useful insights. My work includes data cleaning and analysis, machine-learning notebooks, API-based data wrangling, and a Django application for tracking local election results.
+I am a data and analytics professional with 6+ years of experience building data solutions, developing analytical models, and turning complex datasets into actionable business insights. My work spans data engineering, business intelligence, product and customer analytics, revenue operations, and financial analytics.
+
+I work across data pipelines, analytics-ready models, reporting, and visualization. I also use customer behavior analysis, financial modeling, forecasting, and performance analytics to support better product and business decisions.
 
 ## Skills and tools
 
-- **Programming and analysis:** Python, pandas, Jupyter Notebook, Excel/VBA
-- **Data work:** data cleaning, exploratory data analysis, feature engineering, feature selection, and train/test workflows
-- **Applications:** Django, HTML, CSS, SQLite
-- **Data collection:** API-based data wrangling and analysis
-- **Exploring:** dbt and SQL-based transformation workflows
+- **Data engineering and transformation:** SQL, Python, Azure, Databricks, dbt, Airflow
+- **Analytics and business intelligence:** Power BI, Looker, Metabase, Excel/VBA
+- **Analytics:** product and customer analytics, revenue operations, commercial analytics, financial modeling, forecasting, and performance analytics
+- **Data foundations:** pipeline development, analytics-ready data modeling, data quality, automation, and process optimization
+- **Applied projects:** pandas, Jupyter Notebook, exploratory data analysis, feature engineering, and machine-learning workflows
+- **Web application development:** Django, HTML, CSS, and SQLite
 
 ## Selected projects
 
@@ -20,6 +23,10 @@ I build data projects and practical tools that turn raw information into useful 
 - [Data Preparation for Machine Learning](https://github.com/CarlsonNgwasiri/Data-Preparation-for-Machine-Learning-In-Python-Part-1-Import-Clean-Data) — A project series covering data import and cleaning, EDA, train/test splitting, feature engineering, and feature selection.
 - [TMDb Movies Analysis](https://github.com/CarlsonNgwasiri/TMDb-Movies-Analysis) — Movie data analysis with Python, pandas, and Jupyter Notebook.
 - [Excel VBA](https://github.com/CarlsonNgwasiri/EXCEL-VBA) — VBA tools for student and teacher registration and school reports.
+
+## Certifications
+
+- dbt Fundamentals — dbt Labs
 
 ## Connect
 
