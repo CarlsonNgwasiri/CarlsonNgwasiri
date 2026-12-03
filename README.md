@@ -50,4 +50,3 @@ I work across data pipelines, analytics-ready models, reporting, and visualizati
 ## 🤝 Connect
 
 - [LinkedIn](https://www.linkedin.com/in/ngwasiri-carlson-atanga/)
-- [X](https://twitter.com/CarlsonNgwasiri)
